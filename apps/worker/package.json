@@ -19,11 +19,11 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@hono/zod-openapi": "1.6.3",
+    "@hono/zod-openapi": "1.6.4",
     "@tray-sh/schema": "workspace:*",
     "@tray-sh/theme": "workspace:*",
-    "hono": "^4.13.14",
-    "jose": "^6.2.13",
+    "hono": "^4.13.23",
+    "jose": "^6.3.0",
     "zod": "^4.6.7"
   }
 }
