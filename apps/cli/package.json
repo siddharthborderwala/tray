@@ -11,12 +11,12 @@
     "dev": "bun run src/index.ts"
   },
   "dependencies": {
-    "@bomb.sh/router": "0.8.0",
-    "@clack/prompts": "^1.8.1",
+    "@bomb.sh/router": "0.8.2",
+    "@clack/prompts": "^1.9.0",
     "@tray-sh/schema": "workspace:*",
     "@tray-sh/theme": "workspace:*",
-    "fflate": "^0.8.3",
-    "hono": "^4.13.14",
+    "fflate": "^0.8.4",
+    "hono": "^5.0.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
